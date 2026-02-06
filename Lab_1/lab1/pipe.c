@@ -8,7 +8,7 @@
 int main(int argc, char *argv[])
 {
 	// Three cases: 0 arguments, program should exit with error
-	// 1 argument, program should run with no piping
+	// 1 argument, program should run with no piping (piping is unnecessary just to run one command)
 	// > 1 argument, piping occurs
 
 	// No arguments provided
