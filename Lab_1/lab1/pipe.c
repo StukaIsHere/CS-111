@@ -33,7 +33,7 @@ int main(int argc, char *argv[])
 
 		for (int i = 1; i < argc; i++) {
 			if (i < argc - 1)
-				pipe(parent_pipe);
+				pipe(child_pipe);
 
 			int pid = fork();
 			if (pid == -1) {
