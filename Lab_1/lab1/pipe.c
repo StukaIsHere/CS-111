@@ -37,14 +37,14 @@ int main(int argc, char *argv[])
 
 			int pid = fork();
 			if (pid == -1) {
-				perror("Failue to create child process")
+				perror("Failue to create child process");
 				exit(errno);
 			}
 
 			if (pid == 0) {
 				if (i > 1) {
 					dup2(parent_pipe[0], 0);
-					close(parent_pipe[0])
+					close(parent_pipe[0]);
 				}
 
 				if (i < argc - 1) {
