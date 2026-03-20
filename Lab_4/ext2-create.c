@@ -313,7 +313,7 @@ void write_block_bitmap(int fd)
 	map_value[127] = 0x80;
 
 	// Padding rest of bitmap
-	for (int i = 0; i < BLOCK_SIZE; i++) {
+	for (int i = 128; i < BLOCK_SIZE; i++) {
 		map_value[i] = 0xFF;
 	}
 
